@@ -451,7 +451,7 @@ section{padding:7rem 5rem}
 .pf-card:hover{transform:translateY(-4px);border-color:rgba(201,168,76,0.5)}
 .pf-media{width:100%;height:100%;object-fit:cover;display:block}
 @media(min-width:1025px){.pf-card--family .pf-media{object-fit:contain}}
-.pf-card--angel .pf-media,.pf-card--artist .pf-media{object-fit:contain}
+.pf-card--angel .pf-media,.pf-card--artist .pf-media,.pf-card--portrait .pf-media{object-fit:contain}
 /* Класс is-empty снимает скрипт, когда файл действительно загрузился.
    Пока файла нет — карточка показывает заглушку и не кликается. */
 .pf-card.is-empty{cursor:default}
@@ -966,6 +966,20 @@ footer{
        и заглушка «Скоро здесь» сменится снимком. Править HTML при этом не нужно.
        Подробности и требования к файлам — 02_Сайт\media\README.md -->
   <div class="pf-grid">
+
+    <figure class="pf-card pf-card--portrait reveal" data-full="media/hirono-style.png">
+      <img class="pf-media" src="media/hirono-style.png" alt="Коллекционная фигурка в красной шапке с гитарой" loading="lazy">
+      <figcaption class="pf-cap">
+        <span class="pf-title">Коллекционная фигурка в стиле Hirono</span>
+      </figcaption>
+    </figure>
+
+    <figure class="pf-card pf-card--portrait reveal" data-full="media/sin-sin.png">
+      <img class="pf-media" src="media/sin-sin.png" alt="Фигурка обезьяны Син-Син в соломенной шляпе с ромашками" loading="lazy">
+      <figcaption class="pf-cap">
+        <span class="pf-title">Син-Син</span>
+      </figcaption>
+    </figure>
 
     <figure class="pf-card reveal" data-full="media/footballer.jpg">
       <img class="pf-media" src="media/footballer.jpg" alt="Фигурка футболиста с мячом на зелёной подставке" loading="lazy">
